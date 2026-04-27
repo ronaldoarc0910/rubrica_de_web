@@ -1,0 +1,10 @@
+{
+  "agilidad": 5,
+  "color_piel": "moreno",
+  "conocimiento": 4,
+  "fuerza": 8,
+  "id": 1,
+  "magia": 2,
+  "nombre": "Guerrero",
+  "raza": "humano"
+}
